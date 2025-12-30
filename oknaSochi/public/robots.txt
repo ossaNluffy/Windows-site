@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ремонт-окон.com/sitemap.xml

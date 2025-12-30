@@ -1,0 +1,801 @@
+/* Основной контейнер */
+.main-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+
+p.offer {
+  color: #ffffff;
+  font-weight: 600;
+  text-shadow: 0 0 3px #121212;
+}
+
+
+h2 {
+  color: #0094ed;
+}
+
+
+h3 {
+  color: #0094ed;
+}
+
+
+
+
+p {
+  color: #353030;
+  ;
+  font-weight: 500;
+  padding: .3rem;
+}
+
+td {
+  color: black;
+}
+
+
+.h1-container {
+  flex: 1 1 25%;
+}
+
+
+.main-container h1 {
+  font-size: 9em;
+  margin-bottom: 20px;
+  /* flex: 1 1 12%; */
+  max-width: 30%;
+  color: #0094ed;
+  text-shadow: 4px 4px #ffffff;
+}
+
+
+
+@media (max-width: 768px) {
+
+  .main-container h1 {
+    font-size: xxx-large;
+  }
+
+  .main-container {
+    position: relative;
+    /* width: 97%; */
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+  }
+
+
+  .services-container {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+
+  }
+
+  .modal-content {
+    width: auto;
+  }
+
+
+  .advantage span {
+    font-size: x-large;
+  }
+
+
+
+  .advantages {
+
+
+    display: flex;
+    justify-content: flex-start !important;
+    gap: 30px;
+    margin-bottom: 50px;
+    overflow-x: auto;
+
+
+  }
+
+}
+
+
+
+
+/* === Таблица цен === */
+.price-table {
+  width: 100%;
+  margin-top: 15px;
+  border-collapse: collapse;
+}
+
+.price-table th,
+.price-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.price-table th {
+  background-color: #0094ed;
+  font-weight: bold;
+  color: white;
+}
+
+.price-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+
+
+/* === Блок "О НАС" === */
+.about-us {
+  padding: 80px 2%;
+  background: linear-gradient(to bottom, #f8f8f8, #e6e6e6);
+  text-align: center;
+  border-top: 5px solid #0094ed;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* === Заголовок === */
+.about-title {
+  font-size: 3rem;
+  color: #0094ed;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* === Добавляем подчеркивание заголовка === */
+.about-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 5px;
+  background: #0094ed;
+  margin: 10px auto 0;
+}
+
+/* === Блок преимуществ === */
+.advantages {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 50px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+}
+
+.advantage {
+  background: white;
+
+  padding: 20px 25px;
+  border-radius: 12px;
+  text-align: center;
+  width: auto;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.advantage:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.advantage span {
+  display: block;
+
+  font-weight: bold;
+  color: #0094ed;
+}
+
+.advantage p {
+  font-size: 1rem;
+  color: #444;
+  margin-top: 8px;
+}
+
+/* === Блок "О компании" (Фото + Текст) === */
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  text-align: left;
+  animation: slideUp 1s ease-in-out;
+}
+
+.master-photo {
+  width: 270px;
+
+  transition: transform 0.3s ease-in-out;
+}
+
+.master-photo:hover {
+  transform: scale(1.05);
+}
+
+/* === Текст в блоке "О компании" === */
+.about-text {
+  max-width: 600px;
+}
+
+.about-text p {
+  font-size: 1.3rem;
+  color: #333;
+  line-height: 1.8;
+  margin-bottom: 15px;
+}
+
+/* === Выделенный текст === */
+.bold {
+  font-weight: bold;
+  color: #000;
+}
+
+.highlight {
+  color: #0094ed;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* === Анимации === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+
+/* === Блок "Почему выбирают нас?" === */
+.why-us {
+  padding: 80px 10%;
+  background: #f8f8f8;
+  text-align: center;
+  border-top: 5px solid #0094ed;
+}
+
+/* === Заголовок === */
+.why-us-title {
+  font-size: 2.8rem;
+  color: #0094ed;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 40px;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.why-us-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 5px;
+  background: #0094ed;
+  margin: 10px auto 0;
+}
+
+/* === Контейнер карточек === */
+.why-us-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* === Карточки доверия === */
+.why-us-card {
+  flex: 1 1 15%;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.why-us-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* === Иконки (SVG) === */
+.why-us-icon {
+  font-size: 3rem;
+  color: #0094ed;
+  margin-bottom: 15px;
+}
+
+/* === Заголовок карточки === */
+.why-us-card h3 {
+  font-size: 1.4rem;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+/* === Описание карточки === */
+.why-us-card p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+
+
+
+
+/* === Блок "Как мы работаем" === */
+.how-we-work {
+
+  background: #f9f6ed;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.how-we-work h2 {
+  font-size: 2.5rem;
+
+  font-weight: bold;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+}
+
+/* === Обертка шагов (содержит и волну, и карточки) === */
+.steps-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* === Контейнер шагов (горизонтальный скролл на мобилках) === */
+.steps-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  width: 100%;
+  padding: 40px 0;
+  z-index: 2;
+  overflow: overlay;
+
+
+
+}
+
+/* === Карточка шага === */
+.step-card {
+  max-width: 40%;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 2;
+
+  /* Анимация скролла */
+  scroll-snap-align: center;
+  flex: 0 0 auto;
+  margin: 0 15px;
+}
+
+/* === Иконка внутри карточки === */
+.step-icon {
+  width: 50px;
+  height: 50px;
+  background: #121212;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.8rem;
+  color: #ffffff;
+  margin: 0 auto 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+
+
+
+/* === Волнистая линия (прячем на мобилках) === */
+.wavy-line {
+  position: absolute;
+  top: 25%;
+  left: 0;
+  width: 95%;
+  height: 120px;
+  margin-left: 2rem;
+  stroke-width: 4;
+  stroke: #0094ed;
+  fill: none;
+  opacity: 0;
+  animation: fadeIn 1s ease-in-out forwards;
+  z-index: 1;
+}
+
+/* Скрываем волну на мобилках */
+@media (max-width: 768px) {
+  /* .wavy-line {
+    display: none;
+  } */
+
+
+
+  /* Для мобильных - скролл и листание */
+
+  .steps-container {
+    justify-content: flex-start;
+    padding-left: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    white-space: normal;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+
+/* === Блок "Экстренное вскрытие без вызова МЧС" === */
+.emergency-unlock {
+  display: flex;
+  padding: 1rem;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-items: center;
+  background: #fffaf1;
+}
+
+.emergency-content {
+  max-width: 600px;
+}
+
+.emergency-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.emergency-content p {
+  font-size: 1.2rem;
+  color: #333;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.emergency-image {
+  width: 30vw;
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Блок "Контакты" === */
+.contacts {
+  padding: 80px 10%;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.contacts h2 {
+  font-size: 2.5rem;
+
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.contacts p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* === Контейнер кнопок === */
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* === Кнопки контактов === */
+.contact-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 25px;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contact-btn svg {
+  font-size: 1.5rem;
+}
+
+/* === Стили для разных кнопок === */
+.phone {
+  background: #333;
+}
+
+.whatsapp {
+  background: #25D366;
+}
+
+.telegram {
+  background: #0088CC;
+}
+
+/* === Эффект наведения === */
+.contact-btn:hover {
+  opacity: 0.8;
+}
+
+/* === Адаптация для мобилок === */
+@media (max-width: 768px) {
+  .contact-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .emergency-image {
+    width: 70vw;
+  }
+
+  .contact-btn {
+
+    justify-content: center;
+  }
+}
+
+/* Общий контейнер */
+.steps-container {
+  overflow-x: auto;
+  /* Включаем горизонтальный скролл */
+
+  scrollbar-width: thin;
+  /* Для Firefox */
+  scrollbar-color: #007bff #e0e0e0;
+  /* Цвет ползунка и фона */
+}
+
+
+
+
+
+
+
+/* === Контейнер кнопки и блока === */
+.floating-container {
+  position: fixed;
+  bottom: 25px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+}
+
+/* === Кнопка "Контакты" === */
+.floating-button {
+  background: #ff3b3b;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 18px;
+  cursor: pointer;
+  transition: all 0.4s ease-in-out;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Когда кнопка нажата, превращается в квадратный блок */
+.floating-container.expanded .floating-button {
+  border-radius: 15px;
+  width: 200px;
+  height: 50px;
+}
+
+/* === Блок контактов (анимация появления) === */
+.contact-box {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transform: scale(0);
+  visibility: hidden;
+  transition: all 0.4s ease-in-out;
+}
+
+/* Когда открыто, блок растет из кнопки */
+.floating-container.expanded .contact-box {
+  transform: scale(1);
+  opacity: 1;
+  visibility: visible;
+  margin-top: 10px;
+}
+
+/* === Ссылки в контактах === */
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.contact-link:hover {
+  background: rgba(255, 59, 59, 0.1);
+}
+
+
+
+/* Основные стили для хедера */
+.header {
+  background: transparent;
+  color: white;
+  padding: 10px 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.header-container {
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.header-link {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.header-link:hover {
+  color: #ffeb3b;
+}
+
+/* Бургер-иконка */
+.burger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* Адаптив */
+@media screen and (max-width: 768px) {
+  .burger {
+    display: block;
+  }
+
+  .header-nav {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #007bff;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 10px 20px;
+    display: none;
+  }
+
+  .header-nav.active {
+    display: flex;
+  }
+
+  .header-link {
+    padding: 10px 0;
+    width: 100%;
+  }
+}
+
+
+
+/* Для Webkit-браузеров (Chrome, Safari, Edge) */
+.steps-container::-webkit-scrollbar {
+  height: 8px;
+  /* Высота скроллбара */
+}
+
+.steps-container::-webkit-scrollbar-track {
+  background: #e0e0e0;
+  /* Цвет фона */
+  border-radius: 10px;
+  /* Скругляем */
+}
+
+.steps-container::-webkit-scrollbar-thumb {
+  background: #007bff;
+  /* Цвет ползунка */
+  border-radius: 10px;
+  /* Скругление */
+  transition: background 0.3s ease-in-out;
+}
+
+.steps-container::-webkit-scrollbar-thumb:hover {
+  background: #0056b3;
+  /* Темнее при наведении */
+}
+
+.emergency-content a {
+  font-size: xx-large;
+}

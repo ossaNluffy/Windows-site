@@ -1,0 +1,432 @@
+.mosquito-nets {
+    text-align: center;
+    max-width: 95vw;
+    margin: auto;
+    padding: 20px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Контейнер */
+.content {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Левый блок (меню) */
+.menu {
+    width: 250px;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: #f9f9f9;
+}
+
+.menu-item {
+    padding: 12px;
+    cursor: pointer;
+    border-bottom: 1px solid #ddd;
+    transition: background 0.3s ease;
+}
+
+.menu-item:last-child {
+    border-bottom: none;
+}
+
+.menu-item:hover,
+.menu-item.active {
+    background-color: #eef5ff;
+    font-weight: bold;
+    color: #6495ed;
+    border-left: 4px solid #0073e6;
+    padding-left: 8px;
+}
+
+/* Правый блок (контент) */
+.display {
+    flex-grow: 1;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.display h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Условия выезда */
+.conditions {
+    background: #eef5ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.conditions p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Описание + Фото */
+.description {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    margin: .2rem;
+    margin-bottom: 20px;
+    border-top: 5px solid;
+    border-left: 2px solid;
+    border-right: 2px solid;
+    box-shadow: 0px 3px 6px 0px #9b9b9b57;
+
+    border-color: #6495ed;
+}
+
+.main-image {
+    max-width: 20vw;
+    margin: 2rem;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Таблица цен */
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.price-table th {
+    background: #6495ed;
+    color: white;
+    padding: 12px;
+}
+
+.price-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.price-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* Особенности */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.feature-box {
+    min-width: 20%;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #6495ed;
+    font-size: 14px;
+    box-shadow: 2px 1px 6px #b9b9b99e;
+}
+
+.feature-box h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Как заказать */
+.order-steps {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.order-steps li {
+    font-size: 14px;
+    margin: 5px 0;
+    position: relative;
+    padding-left: 10px;
+}
+
+.order-steps li::before {
+    content: "✔";
+    color: #6495ed;
+    position: absolute;
+    left: -10px;
+    font-weight: bold;
+}
+
+/* Кнопки */
+.button {
+    display: inline-block;
+    background: #ff4d00;
+    color: white;
+    padding: 10px 15px;
+    text-align: center;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    text-decoration: none;
+}
+
+.button:hover {
+    background: #cc3d00;
+}
+
+
+
+
+
+/* Виды москитных дверей */
+.door-types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.door-type {
+    width: 16%;
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 8px;
+    border-left: 4px solid #6495ed;
+    max-width: 15rem;
+    box-shadow: 2px 1px 6px #b9b9b99e;
+}
+
+.door-type h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Таблица цен */
+.price-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.price-table th {
+    background: #6495ed;
+    color: white;
+    padding: 12px;
+}
+
+.price-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.price-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* Как заказать */
+.order-steps {
+    padding-left: 20px;
+    margin-top: 15px;
+}
+
+.order-steps li {
+    font-size: 14px;
+    margin: 5px 0;
+    position: relative;
+    padding-left: 10px;
+}
+
+.order-steps li::before {
+    content: "✔";
+    color: #6495ed;
+    position: absolute;
+    left: -10px;
+    font-weight: bold;
+}
+
+
+.polotno {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.polotno1 {
+    flex: 1 1 45%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around
+}
+
+
+.polotno1 p {
+    font-size: x-small;
+}
+
+.container {
+    align-items: flex-start;
+    display: flex;
+    flex-direction: row;
+    height: 2rem;
+    justify-content: space-around;
+    max-width: 1200px;
+    width: 90%;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+.plise-img {
+    width: 3vw;
+}
+
+
+.descriptoin1_section {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+
+}
+
+.descriptoin1_section p {
+    max-width: 75%;
+}
+
+
+@media (max-width:720px) {
+    .main-image {
+        max-width: 100%;
+    }
+
+    .mosquito-nets {
+        text-align: center;
+        max-width: 90vw;
+        margin: .4rem;
+        /* padding: 20px; */
+    }
+
+
+
+    .polotno1 {
+        flex: 1 1 45%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        padding-bottom: 9rem;
+        align-items: flex-start;
+    }
+
+
+
+    .container {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        width: auto;
+        height: auto;
+        /* max-width: 1200px; */
+        flex-direction: column;
+    }
+
+    .content {
+        display: flex;
+        width: 1;
+        gap: 20px;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+
+    .feature-box {
+        flex: 1 1 100%;
+    }
+
+
+
+    .menu {
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin: 0;
+        padding: 0;
+        gap: 5px;
+    }
+
+    .menu-item {
+        padding: 10px;
+        cursor: pointer;
+        border-bottom: 1px solid #ddd;
+        box-shadow: 1px 1px;
+    }
+
+
+    .description {
+        display: flex;   
+        flex-wrap: wrap;
+        justify-content: center;
+        flex-direction: row;
+    }
+
+
+    .feature-box{
+        width: 33%;
+    }
+
+    .main-image {
+        max-width: 85%;
+        margin: 1rem;
+        border-radius: 10px;
+        box-shadow: 3px 2px #7aa4f0;
+    }
+
+    .polotno1 h4 {
+        font-size: medium;
+    }
+
+    .polotno1 img {
+        max-width: 45%
+    }
+
+    .polotno {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .descriptoin1_section {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 2rem;
+    }
+
+    .descriptoin1_section p {
+        max-width: 100%;
+
+        order: 2;
+    }
+}

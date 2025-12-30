@@ -1,0 +1,149 @@
+.main {
+  background: #6495ed;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+
+  background-image: url('../assets/window1.jpg');
+  /* путь к локальной картинке */
+  background-size: cover;
+  /* подгоняет изображение под блок */
+  background-position: center;
+  /* центрирует изображение */
+  background-repeat: no-repeat;
+  /* отключает повторение */
+}
+
+
+h1 {
+  font-size: xxx-large;
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+/* Контейнер изображений */
+.image-container {
+  position: relative;
+  width: 100%;
+  max-width: 50vw;
+  aspect-ratio: 4 / 3;
+  margin: 0 auto;
+}
+
+@media (max-width: 420px){
+  .image-container{
+    max-width: 100vw;
+  }
+
+}
+
+
+
+img.logo {
+  height: 5rem;
+}
+
+
+/* Оба изображения */
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+
+.overlay-image {
+  opacity: 0.8;
+}
+
+/* Индикатор */
+.interactive-point {
+  position: absolute;
+  /* Размещаем индикаторы внутри image-container */
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  z-index: 2;
+}
+
+/* Оранжевая точка */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 153, 0, 0.7);
+  }
+  70% {
+    transform: scale(1.3);
+    box-shadow: 0 0 0 10px rgba(255, 153, 0, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 153, 0, 0);
+  }
+}
+
+.interactive-point__dot {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: orange;
+  border-radius: 50%;
+  border: 2px solid white;
+  box-shadow: 0 0 0 0 rgba(255, 153, 0, 0.7);
+  animation: pulse 2s infinite;
+  transition: transform 0.2s ease, background-color 0.3s;
+}
+
+
+
+.interactive-point__dot:hover {
+  transform: scale(1.3);
+  background-color: #e08900;
+}
+
+/* Всплывающая подсказка */
+.interactive-point__tooltip {
+  position: absolute;
+  top: -80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  color: #333;
+  padding: 10px;
+  border-radius: 8px;
+  display: none;
+  box-shadow: 1px 1px 6px 3px orange;
+  display: none;
+
+}
+
+.interactive-point__tooltip img {
+  width: 100%;
+  border-radius: 5px;
+  min-width: 10rem;
+}
+
+.interactive-point__tooltip h3 {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.interactive-point__tooltip p {
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.interactive-point__tooltip button {
+  background: orange;
+  color: white;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* Показываем tooltip при наведении */
+.interactive-point:hover .interactive-point__tooltip {
+  display: block;
+}
